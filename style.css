@@ -1,0 +1,221 @@
+/* my css for blueasy project */
+/* teacher said use external css so here it is */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    /* segoe ui not on all computers */
+    background: #fff;
+}
+
+header {
+    background: rgba(70, 80, 90, 0.8);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 10;
+}
+
+nav {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    color: white;
+    font-size: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+.menu li {
+    margin-left: 30px;
+    /* space between links */
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    padding: 10px;
+}
+
+.menu a.active {
+    background: #4bcaff;
+    /* blue color from styleguide */
+}
+
+/* hero section */
+#hero {
+    background: url('images/hero-bg.jpg') center/cover no-repeat;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-text {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 40px;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    margin: 0 0 20px 0;
+}
+
+.hero-text p {
+    font-size: 28px;
+}
+
+/* general sections */
+section {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+h2 {
+    text-transform: uppercase;
+    margin-bottom: 50px;
+}
+
+/* services */
+#services {
+    background: #4bcaff;
+    color: white;
+}
+
+.services-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.service-box {
+    width: 220px;
+}
+
+.service-box .icon {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.service-box h3 {
+    text-transform: uppercase;
+}
+
+/* testimonials */
+#testimonials {
+    background: #f5f5f5;
+}
+
+.quote {
+    max-width: 800px;
+    margin: 0 auto 40px;
+    font-size: 22px;
+    font-style: italic;
+}
+
+.author {
+    color: #555;
+    font-weight: bold;
+}
+
+/* contact */
+#contact {
+    background: url('images/contact-bg.jpg') center/cover no-repeat;
+    color: white;
+}
+
+.contact-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 60px;
+}
+
+.form-part {
+    width: 400px;
+}
+
+.form-part input,
+.form-part textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    color: white;
+}
+
+.form-part input::placeholder,
+.form-part textarea::placeholder {
+    color: white;
+    text-transform: uppercase;
+}
+
+.form-part button {
+    background: #4bcaff;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.info-part {
+    width: 400px;
+    text-align: left;
+}
+footer {
+    background: #222;
+    color: #aaa;
+    padding: 40px;
+    text-align: center;
+}
+
+footer a {
+    color: #aaa;
+    margin: 0 15px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+@media (max-width:900px) {
+
+    .services-container,
+    .contact-container {
+        flex-direction: column;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    .menu {
+        margin-top: 10px;
+    }
+
+    .menu li {
+        margin: 0 15px;
+    }
+}
